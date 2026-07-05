@@ -1,0 +1,4 @@
+node_modules/
+*.sqlite
+*.o
+linker_script_tutorial/simple_program
